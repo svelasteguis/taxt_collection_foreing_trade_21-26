@@ -23,7 +23,8 @@ SELECT (SELECT COUNT(DISTINCT canal_pago) 			FROM raw_data)		AS number_payment_c
 
 /* ================================================================================================================================================================
    Output:   Row count per year. Expected: 2021-2025 full years; 2026 partial.
-   Finding:  There is an increasing trend throughout the years. 2021: 169,249, 2022: 187,790, 2023: 193,116, 2024: 205,188, 2025: 212,793, 2026: 159,680 until September.
+   Finding:  Finding: There is an increasing trend throughout the years 2021 to 2025. 2021: 169,249, 2022: 187,790, 2023: 193,116, 2024: 205,188, 2025: 212,793; 
+			 partial 2026: 159,680 until September.
    ================================================================================================================================================================ */
 SELECT payment_year, 
 	COUNT(*) 
