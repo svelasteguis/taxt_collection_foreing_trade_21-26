@@ -81,7 +81,7 @@ LIMIT 3;
    Finding:  (a) Compared with the same month of the previous year, monthly collection was higher in 11 of 12 months in 2022, 6 of 12 in 2024 and all 12 in
 				 2025, but in only 1 of 12 in 2023. All nine months of 2026 (through September) were above the same months of 2025.
    Finding:	 (b) The individual months from 2021 to partial 2026 with the highest collected amount were April 2026; July 2026; October 2025; August 2026; May 2026.
-				 The highest-collecting month had USD 471 million and the lowest of the group had 438 million.
+				 The highest-collecting month had USD 471 million and the lowest of the group had USD 438 million.
    ================================================================================================================================================================*/
 -- (a) monthly total with year-over-year change
 SELECT payment_year, payment_month,
