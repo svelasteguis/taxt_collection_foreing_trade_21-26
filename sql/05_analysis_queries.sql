@@ -168,8 +168,8 @@ LIMIT 3;
 /* ================================================================================================================================================================
    Question 6: How many times larger is Guayaquil Maritime collection than Guayaquil Air, and is that ratio stable over time?
    Output:   One row per year with both totals and their ratio.
-   Finding:  The maritime-to-air ratio was 16.05 in 2021 and peaked at 18.99 in 2022. Since 2023 it has stayed between 17.07 and 17.85 (17.07 in 2026, 
-			 through September), so Guayaquil Maritime collects roughly 17 to 18 times more than Guayaquil Air.
+   Finding:  The maritime-to-air ratio was 16.05 in 2021 and peaked at 18.99 in 2022. Since 2023 it has stayed between 17.07 and 17.85 
+			 (17.07 in 2026, through September), so Guayaquil Maritime collects roughly 17 to 18 times more than Guayaquil Air.
    ================================================================================================================================================================*/
 SELECT payment_year,
 	SUM(amount_cash) FILTER(WHERE district_name = 'GUAYAQUIL - MARITIMO')						AS maritime_cash,
