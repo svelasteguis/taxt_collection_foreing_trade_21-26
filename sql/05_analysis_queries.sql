@@ -81,7 +81,7 @@ LIMIT 3;
    Finding:  (a) Compared with the same month of the previous year, monthly collection was higher in 11 of 12 months in 2022, 6 of 12 in 2024 and all 12 in
 				 2025, but in only 1 of 12 in 2023. All nine months of 2026 (through September) were above the same months of 2025.
    Finding:	 (b) The individual months from 2021 to partial 2026 with the highest collected amount were April 2026; July 2026; October 2025; August 2026; May 2026.
-				 The highest-collecting month had 471 million USD and the lowest of the group had 438 million.
+				 The highest-collecting month had USD 471 million and the lowest of the group had 438 million.
    ================================================================================================================================================================*/
 -- (a) monthly total with year-over-year change
 SELECT payment_year, payment_month,
@@ -168,8 +168,8 @@ LIMIT 3;
 /* ================================================================================================================================================================
    Question 6: How many times larger is Guayaquil Maritime collection than Guayaquil Air, and is that ratio stable over time?
    Output:   One row per year with both totals and their ratio.
-   Finding:  The maritime-to-air ratio was 16.05 in 2021 and peaked at 18.99 in 2022. Since 2023 it has stayed between 17.07 and 17.85 and in 2026 until
-			 September was 17.07, so Guayaquil Maritime collects roughly 17 to 18 times more than Guayaquil Air.
+   Finding:  The maritime-to-air ratio was 16.05 in 2021 and peaked at 18.99 in 2022. Since 2023 it has stayed between 17.07 and 17.85 (17.07 in 2026, 
+			 through September), so Guayaquil Maritime collects roughly 17 to 18 times more than Guayaquil Air.
    ================================================================================================================================================================*/
 SELECT payment_year,
 	SUM(amount_cash) FILTER(WHERE district_name = 'GUAYAQUIL - MARITIMO')						AS maritime_cash,
